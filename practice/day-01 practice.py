@@ -1,3 +1,4 @@
+1.
 print("Name: Pati Mokshagna")
 print("Age: 20")
 print("Qualification: B.Tech - Computer Science and Engineering")
@@ -5,7 +6,7 @@ print("College Name: Malla Reddy Institute of Technology and Science")
 print("City: Hyderabad")
 
 
-
+2.
 # Get student details
 name = input("Enter Student Name: ")
 
@@ -34,7 +35,7 @@ print("Average Marks:", average)
 
 
 
-
+3.
 # Collect personal details from the user
 name = input("Enter Your Name: ")
 age = input("Enter Your Age: ")
@@ -58,7 +59,7 @@ print("     Profile Created Successfully!")
 
 
 
-
+4.
 # Accept details of five products
 
 name1 = input("Enter Product 1 Name: ")
@@ -117,7 +118,7 @@ print("       Thank You! Visit Again!")
 
 
 
-
+5.
 # Collect employee details
 emp_id = int(input("Enter Employee ID: "))
 name = input("Enter Employee Name: ")
@@ -145,3 +146,32 @@ print("DA (10%)       : Rs.", da)
 print("------------------------------------")
 print("Gross Salary   : Rs.", gross_salary)
 print("====================================")
+
+
+
+6.
+
+# Function to calculate area of rectangle
+def calculate_area(length, width):
+    area = length * width
+    return area
+
+# Accept input from user
+length = float(input("Enter the length of rectangle: "))
+width = float(input("Enter the width of rectangle: "))
+
+# Function calling
+result = calculate_area(length, width)
+
+# Display result
+print("\n----- RECTANGLE AREA -----")
+print("Length:", length)
+print("Width:", width)
+print("Area of Rectangle:", result)
+
+
+
+
+
+
+
